@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f13e10" />
+    <title>AFTERGLOW — Music for the late hours</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="site-shell">
+      <video class="hero-video" autoplay muted loop playsinline poster="图片节点 3.png" aria-hidden="true">
+        <source src="视频节点 4.mp4" type="video/mp4" />
+      </video>
+      <div class="poster" aria-hidden="true"></div>
+      <div class="poster-shade" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+      <div class="ambient-orb orb-one" aria-hidden="true"></div>
+      <div class="ambient-orb orb-two" aria-hidden="true"></div>
+
+      <header class="topbar">
+        <a href="#home" class="brand" aria-label="Afterglow home">AFTERGLOW<span>.</span></a>
+        <nav aria-label="Main navigation">
+          <a class="active" href="#listen">LISTEN</a>
+          <a href="#journal">JOURNAL</a>
+          <a href="#about">ABOUT</a>
+        </nav>
+        <button class="menu-button" type="button" aria-label="Open menu">
+          <i></i><i></i>
+        </button>
+      </header>
+
+      <section class="hero" id="home">
+        <div class="edition">VOLUME <span>01</span> / 2024</div>
+        <div class="hero-copy">
+          <p class="eyebrow">A nocturnal selection</p>
+          <h1>Sound for<br /><em>the afterglow.</em></h1>
+          <p class="intro">A small collection of songs for the hour when the city turns soft, and everything begins to glow again.</p>
+        </div>
+        <div class="live-note"><span class="live-dot"></span><b>ON AIR</b><em>01:23 AM / SHANGHAI</em></div>
+        <div class="hero-meta">
+          <span>37° 47' N&nbsp;&nbsp; / &nbsp;&nbsp;122° 25' W</span>
+          <span>CURATED FOR THE LATE HOURS</span>
+        </div>
+      </section>
+
+      <section class="player-card" id="listen" aria-label="Music player">
+        <div class="track-art"><span>AG</span></div>
+        <div class="track-info">
+          <p class="now-label">NOW SPINNING</p>
+          <h2 id="trackTitle">五月二十七日</h2>
+          <p id="trackArtist">Afterglow Radio</p>
+        </div>
+        <div class="player-controls">
+          <button class="icon-btn previous" type="button" aria-label="Previous track">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14M18 6l-8 6 8 6z"/></svg>
+          </button>
+          <button class="play-button" type="button" aria-label="Play" aria-pressed="false">
+            <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 10 7-10 7z"/></svg>
+            <svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3v14H7zm7 0h3v14h-3z"/></svg>
+          </button>
+          <button class="icon-btn next" type="button" aria-label="Next track">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 8 6-8 6zm10-1v14"/></svg>
+          </button>
+        </div>
+        <div class="track-progress">
+          <span id="elapsed">0:00</span>
+          <input class="progress" type="range" min="0" max="100" value="0" aria-label="Track progress" />
+          <span id="duration">—</span>
+        </div>
+        <button class="sound-toggle" type="button" aria-label="Mute or unmute">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zm12.5 3a4.5 4.5 0 0 0-2-3.74v7.48A4.5 4.5 0 0 0 16.5 12zm0-8.2v2.1a7 7 0 0 1 0 12.2v2.1a9 9 0 0 0 0-16.4z"/></svg>
+        </button>
+        <audio preload="metadata" src="5月27日.mp3"></audio>
+      </section>
+
+      <button class="scroll-cue" type="button" aria-label="Explore playlist">
+        <span>EXPLORE THE SELECTS</span><i></i>
+      </button>
+
+      <section class="partners" aria-label="Music collaborators">
+        <p>CURATED ACROSS<br />LATE-NIGHT FREQUENCIES</p>
+        <div class="partner-marks"><span>◉ SONORA</span><span>◌<b> HYPER</b>WAVE</span><span>◐ NIGHT FM</span><span>∞ ECHO ROOM</span></div>
+      </section>
+
+      <section class="signal-deck reveal" aria-label="Live radio signal">
+        <div class="signal-cover"><span>AG<br /><i>FM</i></span><div class="vinyl-ring"></div></div>
+        <div class="signal-now">
+          <p class="section-kicker"><span class="pulse-dot"></span> LIVE TRANSMISSION / 98.4 FM</p>
+          <h2>Midnight<br /><em>Architecture</em></h2>
+          <p>Low-lit soul, weightless electronics and a little space between each note.</p>
+          <div class="signal-tags"><span>AMBIENT R&amp;B</span><span>01H 18M</span><span>NO ADS</span></div>
+        </div>
+        <div class="signal-side">
+          <p>UP NEXT</p>
+          <strong>02:00<br /><span>Soft Static</span></strong>
+          <div class="waveform" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <button class="listen-live" type="button">TUNE IN <span>↗</span></button>
+        </div>
+      </section>
+
+      <section class="story-section reveal" id="journal">
+        <div class="section-kicker">01 / THE SLOW BURN</div>
+        <div class="story-intro">
+          <h2>Music for the<br /><em>in-between hours.</em></h2>
+          <div class="story-side">
+            <p>We collect songs with a little heat left in them: grooves for the walk home, low-lit rooms, and windows open long after midnight.</p>
+            <button class="round-link" type="button">EXPLORE<br />THE MOOD <span>↗</span></button>
+          </div>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card card-sunset"><div class="card-top"><div class="card-number">01</div><button type="button" aria-label="Play Heat Signals">↗</button></div><div><span>LISTENING ROOM · 42 MIN</span><h3>Heat<br />Signals</h3></div></article>
+          <article class="feature-card card-motion"><div class="card-top"><div class="card-number">02</div><button type="button" aria-label="Play Slow Motion">↗</button></div><div><span>GUEST SELECTOR · LILA YU</span><h3>Slow<br />Motion</h3></div></article>
+          <article class="feature-card card-shadow"><div class="card-top"><div class="card-number">03</div><button type="button" aria-label="Play Night Bloom">↗</button></div><div><span>NEW RELEASE · 2024</span><h3>Night<br />Bloom</h3></div></article>
+        </div>
+      </section>
+
+      <section class="mix-section reveal" id="about">
+        <div class="mix-copy"><p class="section-kicker">02 / TRANSMISSION</p><h2>Stay close<br />to the <em>sound.</em></h2><p class="mix-caption">Three small worlds to step into now.</p></div>
+        <div class="mix-list">
+          <a href="#listen"><span>01</span><b>Selected for a warm night</b><i>36 MIN</i><strong>↗</strong></a>
+          <a href="#listen"><span>02</span><b>Soft focus, heavy bass</b><i>52 MIN</i><strong>↗</strong></a>
+          <a href="#listen"><span>03</span><b>The long way home</b><i>44 MIN</i><strong>↗</strong></a>
+        </div>
+      </section>
+
+      <footer><a class="brand" href="#home">AFTERGLOW<span>.</span></a><p>WHEN THE DAY GETS QUIET, PRESS PLAY.</p><a href="#home">BACK TO TOP ↑</a></footer>
+
+      <aside class="playlist" aria-label="Selected playlist">
+        <div class="playlist-heading"><span>SELECTS / 04</span><button type="button" aria-label="Close playlist">×</button></div>
+        <ol>
+          <li class="selected" data-title="五月二十七日" data-artist="Afterglow Radio" data-src="5月27日.mp3"><span>01</span><strong>五月二十七日</strong><em>Afterglow Radio</em><button type="button" aria-label="Play 五月二十七日">↗</button></li>
+          <li data-title="Velvet Heat" data-artist="The Night Garden"><span>02</span><strong>Velvet Heat</strong><em>The Night Garden</em><button type="button" aria-label="Play Velvet Heat">↗</button></li>
+          <li data-title="Last Light" data-artist="M. Rivers"><span>03</span><strong>Last Light</strong><em>M. Rivers</em><button type="button" aria-label="Play Last Light">↗</button></li>
+          <li data-title="In a Slow Bloom" data-artist="Luna Sola"><span>04</span><strong>In a Slow Bloom</strong><em>Luna Sola</em><button type="button" aria-label="Play In a Slow Bloom">↗</button></li>
+        </ol>
+      </aside>
+      <div class="cursor-glow" aria-hidden="true"></div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
